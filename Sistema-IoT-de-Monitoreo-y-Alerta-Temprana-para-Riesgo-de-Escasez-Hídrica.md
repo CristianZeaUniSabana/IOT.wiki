@@ -3,7 +3,7 @@
 > **Asignatura:** Internet de las Cosas (IoT)  
 > **Institución:** Universidad de La Sabana — Facultad de Ingeniería  
 > **Semestre:** 2026-2  
-> **Docente:** Alejandro Beltrán (@afbeltranp)  
+> **Docente:** Andrés Felipe Beltrán Pulido (@afbeltranp)  
 > **Fecha límite de entregables no tangibles:** 22 de Agosto de 2026  
 
 ---
